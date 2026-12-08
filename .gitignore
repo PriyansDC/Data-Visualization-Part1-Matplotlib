@@ -1,0 +1,29 @@
+
+# Exclude Lecture Notes completely
+Lecture Notes/
+
+# Exclude PDF files inside Assignment Questions
+Assignment Questions/*.pdf
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual documents
+.virtual_documents/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# OS-generated files
+.DS_Store
+Thumbs.db
